@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Web & WordPress Developer</title>
+    <meta name="description" content="พอร์ตโฟลิโอแสดงผลงานการพัฒนาเว็บไซต์ หน้าบ้าน (Front-End) และระบบ WordPress (Custom Themes & Plugins) ของนักพัฒนาเว็บมืออาชีพ">
+    <!-- Google Fonts: Outfit (EN) & Prompt (TH) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Dev<span>Folio</span></a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">หน้าแรก</a>
+                <a href="#portfolio" class="nav-link">ผลงาน</a>
+                <a href="#contact" class="nav-link">ติดต่อ</a>
+                <a href="https://github.com/anawat34115" target="_blank" rel="noopener noreferrer" class="nav-link"><i data-lucide="github" style="width: 16px; height: 16px; vertical-align: middle; margin-right: 4px;"></i>GitHub</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content reveal-item">
+                <span class="hero-badge">Web & WordPress Developer</span>
+                <h1 class="hero-title">สวัสดีครับ, ผมเป็นนักพัฒนาเว็บไซต์ <br><span class="highlight">WordPress & Front-End</span></h1>
+                <p class="hero-subtitle">
+                    เชี่ยวชาญการสร้างสรรค์เว็บไซต์ที่มีความเสถียร รวดเร็ว และโครงสร้างโค้ดได้มาตรฐาน รองรับการเขียน WordPress Custom Themes/Plugins จากดีไซน์ Figma และการเขียนหน้าบ้าน (Front-End) เพื่อตอบโจทย์การทำระบบและการแสดงผลที่ลื่นไหล
+                </p>
+                <div class="hero-cta">
+                    <a href="#portfolio" class="btn btn-primary">ดูผลงานทั้งหมด <i data-lucide="arrow-right"></i></a>
+                    <a href="https://github.com/anawat34115" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i data-lucide="github"></i> GitHub</a>
+                    <a href="assets/resume.pdf" download class="btn btn-secondary"><i data-lucide="file-text"></i> ดาวน์โหลด CV</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="section-container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">Showcase</span>
+                <h2 class="section-title">ผลงานการพัฒนา</h2>
+                <p class="section-subtitle">รวบรวมเว็บไซต์ผลงานจริงที่ได้ลงมือพัฒนาขึ้นจริง ทั้งในฝั่ง WordPress Custom และ Front-End Coding</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="portfolio-filters reveal-item">
+                <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+                <button class="filter-btn" data-filter="wordpress">WordPress Development</button>
+                <button class="filter-btn" data-filter="frontend">Front-End Development</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid reveal-item reveal-stagger" id="portfolio-grid">
+                <!-- โหลดข้อมูลผลงานแบบไดนามิกจาก projects.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section (Simplified) -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="section-header reveal-item">
+                <span class="section-tag">Get In Touch</span>
+                <h2 class="section-title">ช่องทางการติดต่อ</h2>
+                <p class="section-subtitle">หากสนใจสอบถามข้อมูลเพิ่มเติมเกี่ยวกับพอร์ตโฟลิโอหรือต้องการติดต่อสัมภาษณ์งาน สามารถติดต่อได้โดยตรงทางนี้ครับ</p>
+            </div>
+
+            <div class="contact-methods-wrapper reveal-item">
+                <div class="contact-methods-grid">
+                    <div class="contact-method-card">
+                        <div class="method-icon"><i data-lucide="mail"></i></div>
+                        <span class="method-label">อีเมล</span>
+                        <a href="mailto:anawat.apac@gmail.com" class="method-val">anawat.apac@gmail.com</a>
+                    </div>
+                    <div class="contact-method-card">
+                        <div class="method-icon"><i data-lucide="phone"></i></div>
+                        <span class="method-label">เบอร์โทรศัพท์</span>
+                        <a href="tel:0925170453" class="method-val">092-517-0453</a>
+                    </div>
+                </div>
+                
+                <div class="cv-download-wrapper">
+                    <a href="assets/resume.pdf" download class="btn btn-secondary cv-download-btn"><i data-lucide="file-text"></i> ดาวน์โหลด CV / Resume (PDF)</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="copyright">&copy; 2026 DevFolio. All Rights Reserved. Designed for WordPress & Web Developer positions.</p>
+            <div class="social-links">
+                <a href="https://github.com/anawat34115" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="#" aria-label="Globe"><i data-lucide="globe"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal (Hidden by default) -->
+    <div class="project-modal" id="project-modal" aria-hidden="true" role="dialog">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close" aria-label="Close Modal">
+                <i data-lucide="x"></i>
+            </button>
+            <div class="modal-body">
+                <div class="modal-image-col">
+                    <img id="modal-project-img" src="" alt="Project Image">
+                </div>
+                <div class="modal-details-col">
+                    <span class="modal-badge" id="modal-project-badge">Category</span>
+                    <h3 class="modal-title" id="modal-project-name">Project Name</h3>
+                    <p class="modal-desc" id="modal-project-desc">Detailed project description goes here...</p>
+                    
+                    <div class="modal-info-block">
+                        <h4>จุดเด่นและฟังก์ชันที่พัฒนา:</h4>
+                        <ul id="modal-project-features">
+                            <!-- JS will load features here -->
+                        </ul>
+                    </div>
+
+                    <div class="modal-info-block">
+                        <h4>เทคโนโลยีและเครื่องมือ:</h4>
+                        <div class="modal-tech-tags" id="modal-project-tech">
+                            <!-- JS will load tags here -->
+                        </div>
+                    </div>
+
+                    <div class="modal-actions">
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modal-live-link">ดูหน้าเว็บจริง <i data-lucide="external-link"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to Top">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <!-- App JavaScript -->
+    <script src="projects.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
